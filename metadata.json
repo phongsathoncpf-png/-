@@ -1,0 +1,6 @@
+{
+  "name": "รายงานภาพรวมงานคงค้างรายบุคคล",
+  "description": "แดชบอร์ดวิเคราะห์และสรุปงานคงค้างรายบุคคลจากไฟล์ Excel แยกช่วงความล่าช้า 30-60-90-120+ วัน พร้อมเจาะดูรายบุคคลและส่งออกรายงาน PNG/PDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
